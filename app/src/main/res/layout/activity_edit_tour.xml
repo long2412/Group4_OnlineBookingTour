@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Tên tour -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tên tour" android:textStyle="bold"/>
+        <EditText android:id="@+id/etTourName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nhập tên tour"/>
+
+        <!-- Điểm đến -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Điểm đến" android:textStyle="bold"/>
+        <EditText android:id="@+id/etDestination" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nhập điểm đến"/>
+
+        <!-- Giá -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Giá (VNĐ)" android:textStyle="bold"/>
+        <EditText android:id="@+id/etPrice" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nhập giá" android:inputType="numberDecimal"/>
+
+        <!-- Thành phố (Dropdown) -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Chọn thành phố" android:textStyle="bold"/>
+        <Spinner android:id="@+id/spinnerCity" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <!-- Thời gian bắt đầu -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Thời gian bắt đầu" android:textStyle="bold"/>
+        <EditText android:id="@+id/etStartTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nhập thời gian bắt đầu"/>
+
+        <!-- Mô tả -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Mô tả tour" android:textStyle="bold"/>
+        <EditText android:id="@+id/etDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nhập mô tả tour"/>
+
+        <!-- Tour Guides Spinner -->
+        <Spinner
+            android:id="@+id/spinnerTourGuides"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:spinnerMode="dropdown"/>
+
+        <!-- Ảnh của Tour -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ảnh Tour"
+            android:textStyle="bold"/>
+
+        <ImageView
+            android:id="@+id/ivTourImage"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:background="@android:color/darker_gray"
+            android:src="@drawable/favourite"/>
+
+        <Button
+            android:id="@+id/btnSelectImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chọn ảnh"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Nút lưu -->
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lưu chỉnh sửa"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Nút xóa -->
+        <Button
+            android:id="@+id/btnDeleteTour"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Xóa Tour"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@android:color/holo_red_light"/>
+
+    </LinearLayout>
+</ScrollView>

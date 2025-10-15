@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="teal_700">#00796B</color>
+    <color name="red">#FF0000</color>
+    <color name="purple_500">#9C27B0</color> <!-- Màu tím -->
+    <color name="light_gray">#F5F5F5</color>
+    <color name="primaryColor">#4CAF50</color> <!-- Green (Change as needed) -->
+    <color name="primaryDarkColor">#388E3C</color> <!-- Darker Green -->
+    <color name="accentColor">#FFC107</color> <!-- Accent Color -->
+
+    <color name="light_green">#A5D6A7</color> <!-- Light Green -->
+
+
+    <color name="orange">#FFA500</color> <!-- Màu cam -->
+
+
+    <color name="green">#4CAF50</color>  <!-- Màu xanh lá -->
+
+
+</resources>
+
