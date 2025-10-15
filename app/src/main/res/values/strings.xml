@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Group4_OnlineBookingTour</string>
+    <string name="title_activity_home_page" translatable="false">HomePage</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment" translatable="false">Hello blank fragment</string>
+    <string name="tour_image" translatable="false">Hình ảnh tour</string>
+    <string-array name="booking_status_options">
+        <item>Pending</item>
+        <item>Confirmed</item>
+        <item>Cancelled</item>
+    </string-array>
+
+    <string name="language_label" translatable="false">Chọn Ngôn Ngữ:</string>
+    <string name="save_button" translatable="false">Lưu Cài Đặt</string>
+    <string name="password_requirements">
+        Password must have: \n+ at least 6 characters \n+ at least uppercase \n+ numbers \n+ at least special characters.
+    </string>
+</resources>

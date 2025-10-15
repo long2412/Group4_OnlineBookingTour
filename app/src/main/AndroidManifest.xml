@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Group4_OnlineBookingTour"
+        tools:targetApi="31">
+        <activity
+            android:name=".activities.WebViewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.UserProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.UserDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.TourGuideDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.TourDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.SignUpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.PaymentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ManageCityActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ManageCategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ManageAccountActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.LegalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.HomePage"
+            android:exported="false" />
+        <activity
+            android:name=".activities.HelpDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.HelpCenterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.GuideListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ForgotPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.EditTourActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.EditCityActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.EditCategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ContactUsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ChangePasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.BookingDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.BookingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.AdminViewMessagesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.AddTourActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.AddCityActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.AddCategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.AddAccountActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
